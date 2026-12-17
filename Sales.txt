@@ -1,2 +1,2 @@
 Sales 1=1000
-Sales 2=2000
+Sales 2=5000
